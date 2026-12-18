@@ -1,0 +1,70 @@
+/* --- BACKUP LIST --- */
+.backup-list {
+    position: absolute;
+    top: 0;
+    right: 60px;
+    /* Show to the left of the sidebar */
+    width: 200px;
+    max-height: 300px;
+    overflow-y: auto;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+}
+
+.backup-item {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.2s;
+}
+
+.backup-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.backup-item:last-child {
+    border-bottom: none;
+}
+
+.backup-item:hover {
+    background: var(--bg-body);
+}
+
+.backup-item span {
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--text-main);
+}
+
+.backup-item small {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.backup-delete {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    padding: 5px;
+    border-radius: 4px;
+    transition: 0.2s;
+    opacity: 0.5;
+}
+
+.backup-item:hover .backup-delete {
+    opacity: 1;
+}
+
+.backup-delete:hover {
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.1);
+}

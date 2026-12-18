@@ -1,0 +1,22 @@
+/* Base Placeholder Style */
+.custom-placeholder {
+    position: absolute;
+    top: 30px;
+    left: 50px;
+    right: 50px;
+    color: var(--text-muted);
+    font-style: italic;
+    font-family: var(--font-editor);
+    font-size: 1.15rem;
+    line-height: 1.9;
+    pointer-events: none;
+    /* Allows clicking through to the editor */
+    z-index: 10;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    user-select: none;
+    display: block;
+    /* Default is visible */
+}
+
+/* CSS Logic Removed. Handled by JS input event */

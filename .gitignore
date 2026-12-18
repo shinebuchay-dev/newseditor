@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Secrets / local env
+.env
+.env.*
+!.env.example
+
+# Local mac helper app (not for hosting)
+News Editor Localhost.app/
+
+# Android local build artifacts
+android/app/build/
+android/.gradle/
+*.keystore
+*.jks
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
